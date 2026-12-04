@@ -2,8 +2,10 @@
 .env
 *.env
 
-# Agent 实验时的工作区（模型生成的文件）
-workspace/
+# Agent 实验时的工作区（模型生成的文件不提交，但示例文件要留着，
+# 否则别人 clone 下来第一次提问"读 README.md"会找不到文件）
+workspace/*
+!workspace/README.md
 
 # Python 缓存
 __pycache__/
