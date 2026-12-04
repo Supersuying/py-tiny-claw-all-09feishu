@@ -524,7 +524,7 @@ C.check(all(r.request_body.msg_type == "text" for r in sent_api),
 # ============================================================
 # 第 7 组：加锁 —— 同一时刻只有一个 engine.run()
 # ============================================================
-C.group("加锁：并发两条消息不会同时改工作目录（PPT 第五部分）")
+C.group("加锁：并发两条消息不会同时改工作目录")
 C.check(isinstance(getattr(bot, "run_lock", None), type(threading.Lock())),
         "FeishuBot.__init__ 里创建了 self.run_lock")
 
